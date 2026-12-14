@@ -80,3 +80,7 @@ Start **Share to apps** before opening the device picker in OBS. With `exclusive
 - **No camera detected.** Check `ls -l /dev/v4l/by-id/` for an entry matching `*Insta360_X4*-video-index0`. Run `wpctl status` to confirm the X4 appears as a video source. X4 View uses `/usr/bin/pw-dump` to find it.
 - **Blank preview.** Close any app capturing the physical X4 directly, then select **Camera off** and **Preview only**. Check that `gst-inspect-1.0 pipewiresrc` and `gst-inspect-1.0 pipewiresink` both find their plugins.
 - **OBS shows the whole panorama.** Select **X4 View** as the source. Selecting the physical **Insta360 X4** bypasses the framing and image controls.
+
+## License
+
+X4 View is licensed under the [Apache License, Version 2.0](LICENSE).
