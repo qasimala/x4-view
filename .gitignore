@@ -1,0 +1,17 @@
+/x4-view
+/build/
+/prev/
+/synthetic-*.png
+*.o
+*.user
+*.conf
+*.insv
+*.insp
+*.lrv
+*.mp4
+*.mkv
+*.mov
+*.jpg
+*.jpeg
+.env
+.env.*
